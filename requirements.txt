@@ -1,4 +1,5 @@
 pandas
+openpyxl
 requests
 fuzzywuzzy
 python-Levenshtein
